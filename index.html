@@ -1,0 +1,185 @@
+<!--
+  File: index.html
+  Purpose: Single-page static editorial brief (Tom Taylor — Vice President, Strategic Advancement) for GitHub Pages hosting.
+-->
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom Taylor | Vice President, Strategic Advancement</title>
+    <meta name="description" content="Tom Taylor — Vice President, Strategic Advancement.">
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Google Fonts: Newsreader (Editorial Serif) & Inter (Clean Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Newsreader', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: '#FAFAF8',
+                        ink: '#1F2933',
+                        slateMuted: '#52606D',
+                        accent: '#0F4C5C',
+                        hairline: '#E4E7EB',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Editorial & Print Styles -->
+    <style>
+        body {
+            background-color: #FAFAF8;
+            color: #1F2933;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: #0F4C5C;
+            text-decoration: underline;
+            text-decoration-color: #CBD2D9;
+            text-underline-offset: 3px;
+            transition: color 0.15s ease, text-decoration-color 0.15s ease;
+        }
+
+        a:hover {
+            color: #1F2933;
+            text-decoration-color: #0F4C5C;
+        }
+
+        /* Clean single-page print stylesheet */
+        @media print {
+            @page {
+                size: letter portrait;
+                margin: 0.55in 0.7in;
+            }
+
+            body {
+                background-color: #FFFFFF !important;
+                color: #1F2933 !important;
+                font-size: 9.75pt !important;
+                line-height: 1.5 !important;
+            }
+
+            main {
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+                max-width: 100% !important;
+            }
+
+            header {
+                padding-bottom: 14pt !important;
+            }
+
+            section {
+                padding-top: 14pt !important;
+                padding-bottom: 14pt !important;
+            }
+
+            .experience-list > article + article {
+                margin-top: 12pt !important;
+            }
+
+            a {
+                text-decoration: none !important;
+                color: #1F2933 !important;
+            }
+
+            section, article {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-paper text-ink selection:bg-accent/10 selection:text-ink">
+
+    <!-- Centered Single-Column Editorial Layout -->
+    <main class="max-w-[720px] mx-auto px-6 py-14 sm:px-8 sm:py-20">
+
+        <!-- Header -->
+        <header class="pb-8 border-b border-hairline">
+            <h1 class="font-serif text-4xl sm:text-[42px] font-medium tracking-tight text-ink leading-tight">
+                Tom Taylor
+            </h1>
+            <p class="mt-2 text-base sm:text-[17px] text-slateMuted font-normal">
+                Vice President, Strategic Advancement
+            </p>
+        </header>
+
+        <!-- Section 1: Why the Accelerator Centre -->
+        <section class="py-9 border-b border-hairline">
+            <h2 class="font-serif text-xl sm:text-[22px] font-medium text-accent mb-4">
+                Why the Accelerator Centre
+            </h2>
+            <p class="text-ink">
+                Living in Waterloo, I have witnessed the Accelerator Centre help build some of the region's strongest early-stage companies and even helped a few expand overseas. After nearly a decade working at the intersection of government, corporate partners, and scaling startups across Canada, Australia, the UK, and Japan, I want to put that network and commercial experience to work directly for the talent coming out of my own community.
+            </p>
+        </section>
+
+        <!-- Section 2: Relevant Experience -->
+        <section class="py-9 border-b border-hairline">
+            <h2 class="font-serif text-xl sm:text-[22px] font-medium text-accent mb-7">
+                Relevant Experience
+            </h2>
+
+            <div class="experience-list space-y-8">
+                <article>
+                    <h3 class="text-base font-semibold text-ink mb-2">
+                        Strategic Partnerships
+                    </h3>
+                    <p class="text-ink">
+                        I have recently led the negotiation and signing of a Letter of Intent for a bilateral MoU between Australia/Investment NSW and MaRS Discovery District. Through aligning priorities between the NSW Premier's Office and Tech Central in Sydney and MaRS leadership in Canada, I translated high-level government interest into concrete, reciprocal services for scaling startups. Navigating complex public and private stakeholders while keeping the focus on tangible value for founders is the core strength I would bring to AC's partnerships and government relations.
+                    </p>
+                </article>
+
+                <article>
+                    <h3 class="text-base font-semibold text-ink mb-2">
+                        Funding &amp; Execution
+                    </h3>
+                    <p class="text-ink">
+                        Leading Investment NSW in Canada operates much like a lean, standalone operation. I set our Canadian market strategy, secure six-figure annual program funding alongside industry co-funding partnerships, and oversee market-entry cohorts for scaling startups. Combined with securing sponsor-backed executive briefings through the Canadian Australian Chamber of Commerce and earlier hands-on alumni fundraising at the University of Exeter (UK), I bring a grounded understanding of how public and corporate funders evaluate value. While I appreciate that autonomy, the pace of a global government agency can feel distant from the companies we serve, and I am ready to bring that same accountability to a founder-focused organization where the impact is immediate.
+                    </p>
+                </article>
+
+                <article>
+                    <h3 class="text-base font-semibold text-ink mb-2">
+                        Founder Commercialization
+                    </h3>
+                    <p class="text-ink">
+                        Across more than 50 early-stage companies I have advised at Investment NSW and the UK Department for International Trade, I have regularly helped technical founders sharpen how they position their product for a new market and turn broad sales pitches into clear, investor-ready prospectuses. Alongside that work in external narrative and program recruitment, I build practical AI workflows into my own day-to-day operations, aligning naturally with the Accelerator Centre's commitment to running a modern, efficient organization.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 3: Let's Connect -->
+        <section class="pt-9">
+            <h2 class="font-serif text-xl sm:text-[22px] font-medium text-accent mb-4">
+                Let's Connect
+            </h2>
+            <p class="text-ink">
+                I am based in Waterloo and would welcome the chance to meet in person to discuss how I can support the Accelerator Centre's partnerships, funding base, and next stage of growth.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>
