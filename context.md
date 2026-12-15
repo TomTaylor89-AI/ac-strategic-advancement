@@ -17,4 +17,6 @@ Static single-page editorial brief (*Tom Taylor | Vice President, Strategic Adva
 - Contact details (email, phone, LinkedIn, and header location line) removed from `index.html` and omitted from repository metadata/commits (`TomTaylor89-AI@users.noreply.github.com` used locally for Git commits).
 
 ## Status
-- Initial static files created and queued for local verification and GitHub Pages deployment.
+- Deployed to GitHub Pages on `main` (`/`).
+- Live URL: `https://tomtaylor89-ai.github.io/ac-strategic-advancement/`
+- Locally verified for typography, layout, and absence of personal contact info before publishing.
